@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { Icon } from 'astro-icon/components';
 
 const agenda = [
   { time: '14:00–14:05', topic: 'Welcome and CoreCollective News', presenter: 'Grant Likely — Arm, CoreCollective Technical Chair' },
@@ -23,8 +24,15 @@ const agenda = [
     <p class="mt-6 text-white/75">CoreCollective Tech Forum is a quarterly event with technical presentations from across the Arm Open Source community. It features presentations and development updates about Linux, Windows on Arm, Confidential Compute, Virtualisation, firmware, enablement of the latest Arm features, and much more. All brought to you by key open source technical leaders. It is open and free to join. </p>
     <p class="mt-6 text-white/75">The first Tech Forum takes place on <time datetime="2026-12-02">2 December 2026</time>, 14:00–17:00 GMT, on Zoom.</p>
 
-    <p class="mt-6">
-      <a href="https://us06web.zoom.us/j/82956103576?pwd=Urkgv5KFjffGZxwLNC4mJqbB3R5Hwb.1" target="_blank" rel="noopener noreferrer" class="text-cc-cyan underline underline-offset-4 hover:text-white">Join Zoom Meeting</a>
+    <p class="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+      <a href="https://us06web.zoom.us/j/82956103576?pwd=Urkgv5KFjffGZxwLNC4mJqbB3R5Hwb.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 rounded-lg bg-[#0b5cff] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#0848cc] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cc-cyan">
+        <Icon name="zoom" size={24} aria-hidden="true" />
+        Join via Zoom
+      </a>
+      <a href="https://youtube.com/live/TwHNOqTHmgk" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 rounded-lg bg-[#c00] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#a00] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cc-cyan">
+        <Icon name="youtube" size={24} aria-hidden="true" />
+        Watch live on YouTube
+      </a>
     </p>
 
     <section class="mt-12" aria-labelledby="agenda-heading">
