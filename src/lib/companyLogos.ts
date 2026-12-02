@@ -9,6 +9,10 @@ export interface CompanyLogo {
  * URLs reference assets on static.corecollective.dev.
  */
 export const companyLogos: Record<string, CompanyLogo> = {
+  fifysixkcloud: {
+    src: "https://static.corecollective.dev/company_logos/56kcloudLogo.svg",
+    alt: "56kcloud logo",
+  },
   accelerat: {
     src: "https://static.corecollective.dev/company_logos/accelerateLogo.png",
     alt: "acclerat logo",
@@ -27,6 +31,10 @@ export const companyLogos: Record<string, CompanyLogo> = {
     src: "https://static.corecollective.dev/company_logos/armLogo.svg",
     alt: "arm logo",
     scale: "0.75",
+  },
+  asr: {
+    src: "https://static.corecollective.dev/company_logos/asrLogo.png",
+    alt: "asr logo",
   },
   astemo: {
     src: "https://static.corecollective.dev/company_logos/astemoLogo.png",
@@ -76,6 +84,10 @@ export const companyLogos: Record<string, CompanyLogo> = {
     src: "https://static.corecollective.dev/company_logos/huawei3.svg",
     alt: "huawei logo",
     scale: "2.8",
+  },
+  hummingbird: {
+    src: "https://static.corecollective.dev/company_logos/hummingbirdLogo.png",
+    alt: "hummingbird logo",
   },
   hyundaimotorgroup: {
     src: "https://static.corecollective.dev/company_logos/hyundaiMotorGroupLogo.png",
