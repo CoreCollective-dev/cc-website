@@ -2,6 +2,7 @@ heading: Working Group Members
 members:
   - { name: AMD, logo: amd }
   - { name: Ampere, logo: ampere }
+  - { name: ASR, logo: asr }
   - { name: Arm, logo: arm }
   - { name: Canonical, logo: canonical }
   - { name: CIX, logo: cix }
