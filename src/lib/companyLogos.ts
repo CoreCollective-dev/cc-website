@@ -9,7 +9,7 @@ export interface CompanyLogo {
  * URLs reference assets on static.corecollective.dev.
  */
 export const companyLogos: Record<string, CompanyLogo> = {
-  fifysixkcloud: {
+  fiftysixkcloud: {
     src: "https://static.corecollective.dev/company_logos/56kcloudLogo.svg",
     alt: "56kcloud logo",
   },

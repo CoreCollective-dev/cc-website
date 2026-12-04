@@ -1,4 +1,5 @@
 heading: Working Group Members
 members:
+  - { name: 56KCloud, logo: fiftysixkcloud }
   - { name: Arm, logo: arm }
   - { name: Linaro, logo: linaro }

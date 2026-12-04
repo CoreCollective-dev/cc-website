@@ -1,5 +1,7 @@
 heading: Working Group Members
 members:
   - { name: Arm, logo: arm }
+  - { name: Canonical, logo: canonical }
+  - { name: Huawei, logo: huawei }
   - { name: Linaro, logo: linaro }
   - { name: Qualcomm, logo: qualcomm }
