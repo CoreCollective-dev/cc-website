@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import backgroundImage from '../../assets/ccbgd3.png';
 import { Icon } from 'astro-icon/components';
 
 const agenda = [
@@ -19,69 +20,81 @@ const agenda = [
 ---
 
 <BaseLayout title="Tech Forum">
-  <div class="mx-auto w-full max-w-6xl px-6 py-16 text-left md:px-12">
-    <h1 class="text-cc-cyan text-3xl md:text-5xl">Tech Forum</h1>
-    <p class="mt-6 text-white/75">CoreCollective Tech Forum is a quarterly event with technical presentations from across the Arm Open Source community. It features presentations and development updates about Linux, Windows on Arm, Confidential Compute, Virtualisation, firmware, enablement of the latest Arm features, and much more. All brought to you by key open source technical leaders. It is open and free to join. </p>
-    <p class="mt-6 text-white/75">The first Tech Forum takes place on <time datetime="2026-12-02">2 December 2026</time>, 14:00–17:00 GMT, on Zoom.</p>
+  <div
+    class="w-full bg-cover bg-center px-8 py-12 md:px-32 md:pb-56"
+    style={{ backgroundImage: `url(${backgroundImage.src})` }}
+  >
+    <h1 class="text-center text-4xl leading-none font-semibold tracking-wide text-white uppercase md:text-6xl">
+      Tech Forum
+    </h1>
+    <p class="mt-10 text-lg leading-relaxed text-white md:mt-16 md:text-xl">CoreCollective Tech Forum is a quarterly event with technical presentations from across the Arm Open Source community. It features presentations and development updates about Linux, Windows on Arm, Confidential Compute, Virtualisation, firmware, enablement of the latest Arm features, and much more. All brought to you by key open source technical leaders. It is open and free to join.</p>
 
-    <p class="mt-6 flex flex-wrap gap-x-6 gap-y-3">
-      <a href="https://us06web.zoom.us/j/82956103576?pwd=Urkgv5KFjffGZxwLNC4mJqbB3R5Hwb.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 rounded-lg bg-[#0b5cff] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#0848cc] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cc-cyan">
-        <Icon name="zoom" size={24} aria-hidden="true" />
-        Join via Zoom
-      </a>
-      <a href="https://youtube.com/live/TwHNOqTHmgk" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 rounded-lg bg-[#c00] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#a00] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cc-cyan">
-        <Icon name="youtube" size={24} aria-hidden="true" />
-        Watch live on YouTube
-      </a>
-    </p>
+    <div class="mt-10 space-y-4 text-left">
+      <details class="rounded-lg border border-white/15 bg-white/5">
+        <summary class="cursor-pointer rounded-lg px-5 py-4 font-semibold text-cc-cyan hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-cc-cyan">Next Tech Forum - TBD</summary>
+        <p class="px-5 pb-5 text-white/75">The date and agenda will be announced here.</p>
+      </details>
 
-    <section class="mt-12" aria-labelledby="agenda-heading">
-      <h2 id="agenda-heading" class="text-2xl">Agenda</h2>
-      <p id="timing-note" class="mt-4 text-white/75">All times are in GMT.</p>
-      <div class="mt-6 overflow-x-auto">
-        <table class="w-full min-w-[640px] border-collapse text-left" aria-describedby="timing-note">
-          <caption class="sr-only">Tech Forum session times, topics and presenters</caption>
-          <thead class="bg-white/5 text-cc-cyan">
-            <tr>
-              <th scope="col" class="p-4">Time</th>
-              <th scope="col" class="p-4">Topic</th>
-              <th scope="col" class="p-4">Presenter</th>
-            </tr>
-          </thead>
-          <tbody>
-            {agenda.map((session) => (
-              <tr class="border-b border-white/15">
-                <td class="whitespace-nowrap p-4 align-top">{session.time}</td>
-                <th scope="row" class:list={["p-4 align-top font-normal", { "pl-10 md:pl-12": session.roadmapItem }]}>
-                  {session.roadmapItem && <span class="sr-only">Arm Roadmap Updates: </span>}
-                  {session.id ? <a class="text-cc-cyan underline underline-offset-4 hover:text-white" href={`#${session.id}`}>{session.topic}</a> : session.topic}
-                </th>
-                <td class="p-4 align-top">{session.presenter || '—'}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </section>
+      <details class="rounded-lg border border-white/15 bg-white/5">
+        <summary class="cursor-pointer rounded-lg px-5 py-4 font-semibold text-cc-cyan hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-cc-cyan"><time datetime="2026-12-02">Dec 2, 2026</time> Tech Forum</summary>
+        <div class="space-y-5 px-5 pb-5">
+          <a href="https://www.youtube.com/watch?v=TwHNOqTHmgk&t=1s" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-cc-cyan underline underline-offset-4 hover:text-white">
+            <Icon name="youtube" size={24} aria-hidden="true" />
+            Watch this Tech Forum on the CoreCollective YouTube channel
+          </a>
 
-    <section class="prose prose-invert mt-16 max-w-none" aria-labelledby="sessions-heading">
-      <h2 id="sessions-heading">Session Details</h2>
-      <article id="nested-virtualisation" class="scroll-mt-36 border-t border-white/15 pt-6">
-        <h3 class="text-cc-cyan">Arm64 Nested Virtualisation Upstream</h3>
-        <p>In this session we'll provide an overview of the arm64 nested virtualisation feature and its upstream development.</p>
-        <p><strong>Lorenzo Stoakes</strong> — Arm, KVM team lead, kernel mm maintainer</p>
-      </article>
-      <article id="virtio-msg" class="mt-10 scroll-mt-36 border-t border-white/15 pt-6">
-        <h3 class="text-cc-cyan">Virtio-msg — A Message-based Transport for Heterogeneous Systems</h3>
-        <p>Virtio-msg is a proposed message-based Virtio transport for heterogeneous systems where PCI and MMIO are not a natural fit. In this session we will discuss its architecture, use cases, and ongoing standardization.</p>
-        <p><strong>Viresh Kumar</strong> — Linaro</p>
-        <p>Viresh Kumar is a Senior Kernel Engineer at Linaro and an active Linux kernel maintainer. He has worked extensively on virtualization technologies including Virtio, Xen, QEMU, and Rust-VMM. His recent work includes the development of the virtio-msg transport, and Rust-based Virtio backends. Beyond virtualization, he co-maintains the Linux CPUFreq and OPP frameworks and has been an upstream Linux kernel contributor for over two decades.</p>
-      </article>
-      <article id="mpam" class="mt-10 scroll-mt-36 border-t border-white/15 pt-6">
-        <h3 class="text-cc-cyan">The Future of MPAM in Linux and resctrl</h3>
-        <p>An MPAM Linux driver roadmap. Support for MPAM in Linux using the resctrl interface is now in mainline Linux but there is still more to be done. I will discuss the upcoming cross-architecture resctrl changes, in Linux, for adding more controls and monitors and what this gives us for MPAM. Also, how PARTID narrowing can be harnessed to give more monitor groups and what more needs to be done in the driver to support existing MPAM features.</p>
-        <p><strong>Ben Horgan</strong> — Arm, MPAM driver co-maintainer</p>
-      </article>
-    </section>
+          <details>
+            <summary class="cursor-pointer rounded-lg px-5 py-4 font-semibold text-cc-cyan hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-cc-cyan">Agenda and session details</summary>
+            <div class="rounded-lg bg-black px-4 py-5">
+                <p id="timing-note" class="text-white/75">All times are in GMT.</p>
+                <div class="mt-6 overflow-x-auto">
+                  <table class="w-full min-w-[640px] border-collapse text-left" aria-describedby="timing-note">
+                    <caption class="sr-only">Tech Forum session times, topics and presenters</caption>
+                    <thead class="bg-white/5 text-cc-cyan">
+                      <tr>
+                        <th scope="col" class="p-4">Time</th>
+                        <th scope="col" class="p-4">Topic</th>
+                        <th scope="col" class="p-4">Presenter</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {agenda.map((session) => (
+                        <tr class="border-b border-white/15">
+                          <td class="whitespace-nowrap p-4 align-top">{session.time}</td>
+                          <th scope="row" class:list={["p-4 align-top font-normal", { "pl-10 md:pl-12": session.roadmapItem }]}>
+                            {session.roadmapItem && <span class="sr-only">Arm Roadmap Updates: </span>}
+                            {session.id ? <a class="text-cc-cyan underline underline-offset-4 hover:text-white" href={`#${session.id}`}>{session.topic}</a> : session.topic}
+                          </th>
+                          <td class="p-4 align-top">{session.presenter || '—'}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+
+                <section class="prose prose-invert mt-10 max-w-none" aria-labelledby="sessions-heading">
+                  <h2 id="sessions-heading">Session Details</h2>
+                  <article id="nested-virtualisation" class="scroll-mt-36 border-t border-white/15 pt-6">
+                    <h3 class="text-cc-cyan">Arm64 Nested Virtualisation Upstream</h3>
+                    <p>In this session we'll provide an overview of the arm64 nested virtualisation feature and its upstream development.</p>
+                    <p><strong>Lorenzo Stoakes</strong> — Arm, KVM team lead, kernel mm maintainer</p>
+                  </article>
+                  <article id="virtio-msg" class="mt-10 scroll-mt-36 border-t border-white/15 pt-6">
+                    <h3 class="text-cc-cyan">Virtio-msg — A Message-based Transport for Heterogeneous Systems</h3>
+                    <p>Virtio-msg is a proposed message-based Virtio transport for heterogeneous systems where PCI and MMIO are not a natural fit. In this session we will discuss its architecture, use cases, and ongoing standardization.</p>
+                    <p><strong>Viresh Kumar</strong> — Linaro</p>
+                    <p>Viresh Kumar is a Senior Kernel Engineer at Linaro and an active Linux kernel maintainer. He has worked extensively on virtualization technologies including Virtio, Xen, QEMU, and Rust-VMM. His recent work includes the development of the virtio-msg transport, and Rust-based Virtio backends. Beyond virtualization, he co-maintains the Linux CPUFreq and OPP frameworks and has been an upstream Linux kernel contributor for over two decades.</p>
+                  </article>
+                  <article id="mpam" class="mt-10 scroll-mt-36 border-t border-white/15 pt-6">
+                    <h3 class="text-cc-cyan">The Future of MPAM in Linux and resctrl</h3>
+                    <p>An MPAM Linux driver roadmap. Support for MPAM in Linux using the resctrl interface is now in mainline Linux but there is still more to be done. I will discuss the upcoming cross-architecture resctrl changes, in Linux, for adding more controls and monitors and what this gives us for MPAM. Also, how PARTID narrowing can be harnessed to give more monitor groups and what more needs to be done in the driver to support existing MPAM features.</p>
+                    <p><strong>Ben Horgan</strong> — Arm, MPAM driver co-maintainer</p>
+                  </article>
+                </section>
+            </div>
+          </details>
+        </div>
+      </details>
+    </div>
   </div>
 </BaseLayout>
