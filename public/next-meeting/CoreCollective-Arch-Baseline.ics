@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3.11.206.72//NONSGML kigkonsult.se iCalcreator 2.22//
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+X-WR-CALNAME:CoreCollective
+X-WR-CALDESC:Causeway Calendar
+X-MS-OLK-FORCEINSPECTOROPEN:TRUE
+X-WR-TIMEZONE:America/Phoenix
+BEGIN:VTIMEZONE
+TZID:America/Phoenix
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0700
+TZNAME:MST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:32.66.20261201T190458Z@hub.corecollective.dev
+DTSTAMP:20261201T190458Z
+ATTENDEE;RSVP=FALSE:MAILTO:arch-baseline@hub.corecollective.dev
+DESCRIPTION:Agenda to follow at a date closer to the event.\n\n \n\nCoreCol
+ lective is inviting you to a scheduled Zoom meeting.\n\nTopic: Architectur
+ e Baseline\nTime: Jan 5\, 2027 10:00 AM Arizona\n\nJoin Zoom Meeting\nhttp
+ s://us06web.zoom.us/j/82849447617?pwd=bdBRXA4HHz2s1ki3s5dUwfwBVmYxnH.1\n\n
+ Meeting chat link\nhttps://us06web.zoom.us/launch/jc/82849447617\n\nMeetin
+ g ID: 828 4944 7617\nPasscode: 868487\n\n---\n\nOne tap mobile\n+166944491
+ 71\,\,82849447617#\,\,\,\,*868487# US\n+16699006833\,\,82849447617#\,\,\,\
+ ,*868487# US (San Jose)\n\n---\n\nJoin by SIP\n• 82849447617@zoomcrc.com\n
+ \nJoin instructions\nhttps://us06web.zoom.us/meetings/82849447617/invitati
+ ons?signature=zMqXiex3yh6rjKSJQOmRZRBDnsG97LH5X8UhxWM5_ak\n
+DTSTART;TZID=America/Phoenix:20270105T100000
+DTEND;TZID=America/Phoenix:20270105T110000
+ORGANIZER;CN=Architecture Baseline for Distributions:MAILTO:no-reply@hub.co
+ recollective.dev
+SEQUENCE:0
+SUMMARY:Arch Baseline January Sync
+X-ALT-DESC;FMTTYPE=text/html:<p>Agenda to follow at a date closer to the ev
+ ent.</p>\n<p>&nbsp\;</p>\n<p>CoreCollective is inviting you to a scheduled
+  Zoom meeting.</p>\n<p>Topic: Architecture Baseline<br>Time: Jan 5\, 2027 
+ 10:00 AM Arizona</p>\n<p>Join Zoom Meeting<br><a href='https://us06web.zoo
+ m.us/j/82849447617?pwd=bdBRXA4HHz2s1ki3s5dUwfwBVmYxnH.1'>https://us06web.z
+ oom.us/j/82849447617?pwd=bdBRXA4HHz2s1ki3s5dUwfwBVmYxnH.1</a></p>\n<p>Meet
+ ing chat link<br><a href='https://us06web.zoom.us/launch/jc/82849447617'>h
+ ttps://us06web.zoom.us/launch/jc/82849447617</a></p>\n<p>Meeting ID: 828 4
+ 944 7617<br>Passcode: 868487</p>\n<p>---</p>\n<p>One tap mobile<br>+166944
+ 49171\,\,82849447617#\,\,\,\,*868487# US<br>+16699006833\,\,82849447617#\,
+ \,\,\,*868487# US (San Jose)</p>\n<p>---</p>\n<p>Join by SIP<br>&bull\; 82
+ 849447617@zoomcrc.com</p>\n<p>Join instructions<br><a href='https://us06we
+ b.zoom.us/meetings/82849447617/invitations?signature=zMqXiex3yh6rjKSJQOmRZ
+ RBDnsG97LH5X8UhxWM5_ak'>https://us06web.zoom.us/meetings/82849447617/invit
+ ations?signature=zMqXiex3yh6rjKSJQOmRZRBDnsG97LH5X8UhxWM5_ak</a></p>
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT0H15M0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR
