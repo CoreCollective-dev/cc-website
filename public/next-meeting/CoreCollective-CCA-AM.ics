@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:11.54.20261012T152350Z@hub.corecollective.dev
-DTSTAMP:20261012T152350Z
+DTSTAMP:20261209T084713Z
 ATTENDEE;RSVP=FALSE:MAILTO:confidential-compute@hub.corecollective.dev
 DESCRIPTION:Welcome to the bi-weekly CoreCollective Confidential Compute me
  eting!\n\nThis is the new meeting invite sent from the Causeway platform a
@@ -45,12 +45,11 @@ DESCRIPTION:Welcome to the bi-weekly CoreCollective Confidential Compute me
  \nJoin by SIP\n• 87614114473@zoomcrc.com\n\nJoin instructions\nhttps://us0
  6web.zoom.us/meetings/87614114473/invitations?signature=_3uNC_uogxet58eGWW
  7qDnEz7u3KEn8djjPC9hRFIHg\n
-DTSTART;TZID=Europe/London:20261026T100000
-DTEND;TZID=Europe/London:20261026T110000
-ORGANIZER;CN=Confidential Compute:MAILTO:cwy-event-54@hub.corecollective.de
- v
-RRULE:FREQ=WEEKLY;UNTIL=20270930T100000Z;INTERVAL=2;BYDAY=MO
-SEQUENCE:0
+DTSTART;TZID=Europe/London:20270111T100000
+DTEND;TZID=Europe/London:20270111T110000
+ORGANIZER;CN=Confidential Compute:MAILTO:admin@hub.corecollective.dev
+RECURRENCE-ID;TZID=Europe/London:20270104T100000
+SEQUENCE:4
 SUMMARY:CoreCollective Confidential Compute 1/2
 X-ALT-DESC;FMTTYPE=text/html:<p>Welcome to the bi-weekly CoreCollective Con
  fidential Compute meeting!</p>\n<p>This is the new meeting invite sent fro
