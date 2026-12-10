@@ -41,12 +41,17 @@ DESCRIPTION:Welcome to the CoreCollective Virtualization QEMU/KVM Sub-group
  77543#\,\,\,\,*918394# United Kingdom\n+442080806592\,\,82805577543#\,\,\,
  \,*918394# United Kingdom\n\n---\n\nJoin by SIP\n• 82805577543@zoomcrc.com
  \n\nJoin instructions\nhttps://us06web.zoom.us/meetings/82805577543/invita
- tions?signature=0OPQ1vrXxGgk0-zln8X425ZUCvaqiuEM0Wfm172fO-A\n
+ tions?signature=0OPQ1vrXxGgk0-zln8X425ZUCvaqiuEM0Wfm172fO-A\n\nPlease note
+  that this recurring event has changes in some of the occurrences:\nExcept
+ ion for 2026-11-04Exception for 2026-12-02Event on 2026-12-02 was moved to
+  2026-12-09 3:00 pm\nAdditional information added to the event on 2026-12-
+ 09\nException for 2026-12-30\n Please refer to the Calendar on Causeway fo
+ r complete information.\n
 DTSTART;TZID=Europe/London:20260909T150000
 DTEND;TZID=Europe/London:20260909T160000
 ORGANIZER;CN=Virtualization:MAILTO:cwy-event-35@hub.corecollective.dev
 RRULE:FREQ=WEEKLY;UNTIL=20270930T150000Z;INTERVAL=4;BYDAY=WE
-SEQUENCE:3
+SEQUENCE:6
 SUMMARY:CoreCollective Virtualization QEMU/KVM Sub-group
 X-ALT-DESC;FMTTYPE=text/html:<p>Welcome to the CoreCollective Virtualizatio
  n QEMU/KVM Sub-group meeting.</p>\n<p><br>This is the new meeting invite s
@@ -79,7 +84,13 @@ X-ALT-DESC;FMTTYPE=text/html:<p>Welcome to the CoreCollective Virtualizatio
  amp\;sa=D&amp\;source=calendar&amp\;ust=1788939673765778&amp\;usg=AOvVaw3P
  Qn3CmPl6v9_JJidknnqC' target='_blank' rel='noopener'><span style='text-dec
  oration: underline\;'>https://us06web.zoom.us/meetings/82805577543/invitat
- ions?signature=0OPQ1vrXxGgk0-zln8X425ZUCvaqiuEM0Wfm172fO-A</span></a></p>
+ ions?signature=0OPQ1vrXxGgk0-zln8X425ZUCvaqiuEM0Wfm172fO-A</span></a></p><
+ br><hr><p>Please note that this recurring event has changes in some of the
+  occurrences:</p><h4>Exception for 2026-11-04</h4><h4>Exception for 2026-1
+ 2-02</h4><p>Event on 2026-12-02 was moved to 2026-12-09 3:00 pm</p><p>Addi
+ tional information added to the event on 2026-12-09</p><h4>Exception for 2
+ 026-12-30</h4><p><br> Please refer to the Calendar on Causeway for complet
+ e information.</p>
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
