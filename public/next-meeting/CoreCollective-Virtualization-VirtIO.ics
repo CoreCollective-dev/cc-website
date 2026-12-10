@@ -41,12 +41,15 @@ DESCRIPTION:Welcome to the CoreCollective Virtualization VirtIO Sub-group m
  \,\,\,*306392# United Kingdom\n+442034815237\,\,84676886280#\,\,\,\,*30639
  2# United Kingdom\n\n\n---\n\nJoin by SIP\n• 84676886280@zoomcrc.com\n\nJo
  in instructions\nhttps://us06web.zoom.us/meetings/84676886280/invitations?
- signature=Wm8hVwaAYWjAIp6m1z7u2xu2AMQD0sr7rtTG1J0pLTg\n
+ signature=Wm8hVwaAYWjAIp6m1z7u2xu2AMQD0sr7rtTG1J0pLTg\n\nPlease note that 
+ this recurring event has changes in some of the occurrences:\nException fo
+ r 2026-10-27Exception for 2026-11-24Exception for 2026-12-22\n Please refe
+ r to the Calendar on Causeway for complete information.\n
 DTSTART;TZID=Europe/London:20261027T160000
 DTEND;TZID=Europe/London:20261027T170000
 ORGANIZER;CN=Virtualization:MAILTO:cwy-event-53@hub.corecollective.dev
 RRULE:FREQ=WEEKLY;UNTIL=20270930T160000Z;INTERVAL=4;BYDAY=TU
-SEQUENCE:1
+SEQUENCE:4
 SUMMARY:CoreCollective Virtualization VirtIO Sub-group
 X-ALT-DESC;FMTTYPE=text/html:<p>Welcome to the CoreCollective Virtualizatio
  n VirtIO Sub-group meeting.<br>This is the new meeting invite sent from th
@@ -79,7 +82,11 @@ X-ALT-DESC;FMTTYPE=text/html:<p>Welcome to the CoreCollective Virtualizatio
  ce=calendar&amp\;ust=1788939669731624&amp\;usg=AOvVaw1RGu-uvsj-CoH9ZrGNpIj
  m' target='_blank' rel='noopener'><span style='text-decoration: underline\
  ;'>https://us06web.zoom.us/meetings/84676886280/invitations?signature=Wm8h
- VwaAYWjAIp6m1z7u2xu2AMQD0sr7rtTG1J0pLTg</span></a></p>
+ VwaAYWjAIp6m1z7u2xu2AMQD0sr7rtTG1J0pLTg</span></a></p><br><hr><p>Please no
+ te that this recurring event has changes in some of the occurrences:</p><h
+ 4>Exception for 2026-10-27</h4><h4>Exception for 2026-11-24</h4><h4>Except
+ ion for 2026-12-22</h4><p><br> Please refer to the Calendar on Causeway fo
+ r complete information.</p>
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
