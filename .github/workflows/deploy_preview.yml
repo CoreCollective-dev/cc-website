@@ -6,10 +6,20 @@ on:
     types:
       - completed
 
-# Cancel in-progress jobs or runs for the same head branch
+# Serialise deploys per PR branch, but NEVER cancel one that is running.
+# Killing `sst deploy` mid-flight leaves the stage's SST/Pulumi state lock
+# behind, and every later deploy of that stage then fails with "A
+# concurrent update was detected on the app" until someone runs
+# `sst unlock`. With cancel-in-progress off, a newer run waits for the
+# current one to finish; GitHub still drops superseded *pending* runs, so
+# only the latest commit is deployed next.
+#
+# The group includes the head repository because fork PRs frequently use
+# the same branch name (e.g. "main"), and head_branch alone would make
+# unrelated PRs queue behind - or, previously, cancel - each other.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.workflow_run.head_branch }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.event.workflow_run.head_repository.full_name }}-${{ github.event.workflow_run.head_branch }}
+  cancel-in-progress: false
 
 # workflow_run always executes with the permissions and secrets of the
 # base repository, even when the triggering workflow ran against a PR
@@ -30,7 +40,7 @@ jobs:
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     steps:
       - name: Download build artifact
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           name: site-build
           run-id: ${{ github.event.workflow_run.id }}
@@ -97,6 +107,13 @@ jobs:
             echo "preview_url=$URL" >> "$GITHUB_OUTPUT"
             echo "Deployment URL: $URL"
           fi
+
+      - name: Release SST lock after cancellation
+        # If the run is cancelled anyway (manually, or by a timeout) while
+        # sst deploy holds the stage lock, release it so the next deploy
+        # of this PR isn't blocked.
+        if: cancelled() && steps.deploy.outcome == 'cancelled'
+        run: npx sst unlock --stage pr-${{ steps.pr.outputs.PR_NUM }}
 
       - name: Update Status
         if: success() && steps.deploy.outputs.preview_url

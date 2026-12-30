@@ -55,7 +55,7 @@ jobs:
           jq -r ".pull_request.statuses_url" "$GITHUB_EVENT_PATH" > build-metadata/statuses_url.txt
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: site-build
           path: |
