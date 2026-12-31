@@ -43,5 +43,12 @@ jobs:
           aws-region: eu-west-1
 
       - name: Deploy
+        id: deploy
         run: |
           npx sst deploy --stage production
+
+      - name: Release SST lock after cancellation
+        # A cancelled sst deploy leaves the stage's state lock behind and
+        # blocks every later production deploy until `sst unlock` is run.
+        if: cancelled() && steps.deploy.outcome == 'cancelled'
+        run: npx sst unlock --stage production
