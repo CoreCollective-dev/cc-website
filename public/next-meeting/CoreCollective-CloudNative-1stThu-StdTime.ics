@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3.11.206.72//NONSGML kigkonsult.se iCalcreator 2.22//
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+X-WR-CALNAME:CoreCollective
+X-WR-CALDESC:Causeway Calendar
+X-MS-OLK-FORCEINSPECTOROPEN:TRUE
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:30.70.20261225T035908Z@hub.corecollective.dev
+DTSTAMP:20261225T035908Z
+ATTENDEE;RSVP=FALSE:MAILTO:cloud-native@hub.corecollective.dev
+DESCRIPTION:Hi all\,\n\nThe CoreCollective Cloud Native Parity and Performa
+ nce working group will start out meeting semi-monthly on the 1st & 3rd Thu
+ rsdays of the month. \n\nThis series covers Standard Time until North Amer
+ ica switches.  I'll send out a separate invite later for the weird bit whe
+ n North America & Europe get out of sync\, and another series for Daylight
+  Savings.\n\nJoin Zoom Meeting\nhttps://us06web.zoom.us/j/87018920617?pwd=
+ NZ0Tp95ZkG9MtCZ3gv3cpISZvC9UFa.1\n\nMeeting ID: 870 1892 0617\nPasscode: 9
+ 18060\n\n---\n\nOne tap mobile\n+16469313860\,\,87018920617#\,\,\,\,*91806
+ 0# US\n+16694449171\,\,87018920617#\,\,\,\,*918060# US\n\n---\n\nJoin by S
+ IP\n• 87018920617@zoomcrc.com\n\nJoin instructions\nhttps://us06web.zoom.u
+ s/meetings/87018920617/invitations?signature=jnYI0GAj33uFaoJiTNbTnE_78u5Cm
+ RICQANGSOMAdXU\n
+DTSTART;TZID=America/Los_Angeles:20270107T070000
+DTEND;TZID=America/Los_Angeles:20270107T075500
+ORGANIZER;CN=Cloud Native Parity & Performance:MAILTO:cwy-event-70@hub.core
+ collective.dev
+RRULE:FREQ=MONTHLY;UNTIL=20270313T155500Z;BYDAY=TH;BYSETPOS=1
+SEQUENCE:0
+SUMMARY:Cloud Native Parity & Performance - CoreCollective (semi-monthly\, 
+ 1st Thu\, Std Time)
+X-ALT-DESC;FMTTYPE=text/html:<p>Hi all\,</p>\n<p>The CoreCollective Cloud N
+ ative Parity and Performance working group will start out meeting semi-mon
+ thly on the 1st &amp\; 3rd Thursdays of the month.&nbsp\;</p>\n<p>This ser
+ ies covers Standard Time until North America switches.&nbsp\; I'll send ou
+ t a separate invite later for the weird bit when North America &amp\; Euro
+ pe get out of sync\, and another series for Daylight Savings.</p>\n<p>Join
+  Zoom Meeting<br><a href='https://us06web.zoom.us/j/87018920617?pwd=NZ0Tp9
+ 5ZkG9MtCZ3gv3cpISZvC9UFa.1'>https://us06web.zoom.us/j/87018920617?pwd=NZ0T
+ p95ZkG9MtCZ3gv3cpISZvC9UFa.1</a></p>\n<p>Meeting ID: 870 1892 0617<br>Pass
+ code: 918060</p>\n<p>---</p>\n<p>One tap mobile<br>+16469313860\,\,8701892
+ 0617#\,\,\,\,*918060# US<br>+16694449171\,\,87018920617#\,\,\,\,*918060# U
+ S</p>\n<p>---</p>\n<p>Join by SIP<br>&bull\; 87018920617@zoomcrc.com</p>\n
+ <p>Join instructions<br><a href='https://us06web.zoom.us/meetings/87018920
+ 617/invitations?signature=jnYI0GAj33uFaoJiTNbTnE_78u5CmRICQANGSOMAdXU'>htt
+ ps://us06web.zoom.us/meetings/87018920617/invitations?signature=jnYI0GAj33
+ uFaoJiTNbTnE_78u5CmRICQANGSOMAdXU</a></p>
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT0H15M0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR
